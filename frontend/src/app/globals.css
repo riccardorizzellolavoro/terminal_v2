@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0a0a0a;
+  --bg-panel: #111111;
+  --bg-header: #161616;
+  --border-subtle: #1f1f1f;
+  --amber: #ff9800;
+  --green: #00c853;
+  --red: #ff1744;
+  --text-primary: #e5e5e5;
+  --text-muted: #888888;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  margin: 0;
+  padding: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dense slim terminal scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a3a;
+}
